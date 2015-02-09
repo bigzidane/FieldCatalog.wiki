@@ -22,10 +22,10 @@ This is to log you out of the application
 * Working area
 This varies depend of page you are on. As you see in Main screen, the working area will be Search.
 
-New Product
-![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image005.jpg)
-
+# New Product
 To create a Product, there are 4 categories of information, you can set it up
+![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image005.png?raw=true)
+
 ## 1.Primary
 * Name
 * Description
@@ -37,12 +37,12 @@ To create a Product, there are 4 categories of information, you can set it up
 
 ## 2.Permission
 This is to grant View/Design permission for groups. 
-![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image007.jpg)
+![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image007.png?raw=true)
 
 ## 3.Advance
 This is to help you tag Keyword(s) to the product
-![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image009.jpg)
+![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image009.png?raw=true)
 
 ## 4.Custom Fields
 This is to a very strong featuring which to allow you to create dynamic information which is customized for your products. Please see how the system create and generate Custom Fields in Custom Field section.
-![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image011.jpg)
+![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image011.png?raw=true)
