@@ -48,6 +48,7 @@ This is to a very strong featuring which to allow you to create dynamic informat
 ![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image011.png?raw=true)
 
 # Manage product
+![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image013.png?raw=true)
 This page is to list all products in the system as well as features such as Search and Filter.  From this page you can go to 
 * Detail Product page: This is allow to view/edit detail of Product page
 * Product Map: This is to see all screens/fields belong to the Product as graphic mode
@@ -56,6 +57,7 @@ This page is to list all products in the system as well as features such as Sear
 # New Screen
 To create a Screen, there are 5 categories of information (actually 7, I will mention 2 more later), you can set it up
 ## Primary
+![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image015.png?raw=true)
 * Name
 * Description
 * Product
@@ -70,6 +72,7 @@ _Note: To define relationship between this screen and parent screens if it has._
 _Note: This is a screen-shot of this screen so later than we can define fields on this screen-shot_
 
 ## Business Rule
+![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image017.png?raw=true)
 This is to capture business rules or Pseudo code which relates to this screen. Search function can search on those fields.
 ## Message
 This is to link all messages to this screen. For an example, if you are creating a Screen name “Login”, and in case, the user enters wrong username/password, the system fires a message “E7612 UserName/Password is not correct”, so you will create a link between Login screen and the message E7612.
@@ -81,7 +84,7 @@ This is the same as Permission of Product. This is to grant View/Design permissi
 This is the same as Advance of Product. This is to tag Keyword.
  
 # Manage Screen
-
+![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image019.png?raw=true)
 This page is to list all screens in the system as well as features such as Search and Filter.  From this page you can go to 
 * Detail Screen page: This is allow to view/edit detail of Screen page
 * Screen Image: This is a page which you can view/define fields for this screen base on screen-shot. Using Tagging feature.
@@ -90,7 +93,7 @@ This page is to list all screens in the system as well as features such as Searc
  
 
 # New Field
-
+![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image021.png?raw=true)
 To create a Field, there are 5 categories of information (actually 7, I will mention about 2 more later), you can set it up
 ## Primary
 * Name
@@ -99,7 +102,9 @@ To create a Field, there are 5 categories of information (actually 7, I will men
 * Product Version
 * Screen
 * Dependent Fields
+
 _Note: To define relationship between this fields and other fields if it has._
+
 * Active
 * Owner
 * Effective Date
@@ -118,23 +123,25 @@ This is the same as Permission of Product. This is to grant View/Design permissi
 This is the same as Advance of Product. This is to tag Keyword.
 
 # Manage Fields
-
+![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image023.png?raw=true)
 This page is to list all fields in the system as well as features such as Search and Filter.  From this page you can go to 
 * Detail Field page: This is allow to view/edit detail of Screen page
  
-# creen Image
- 
+# Screen Image
+![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image025.png?raw=true)
 This page is to create Fields base on screen-shot of a Screen. You can go to this page by using Screen > Manage > Image.
 On this page, you can Right Click   to open a context menu which you can Create/Assign field on a screen.
+![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image027.png?raw=true)
+
 ## Create/Assign
 If you select Create/Assign, the system will change mouse cursor and allow you to drag a rectangle to define an area of a field as below
- 
+![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image029.png?raw=true)
 After we define a rectangle and release mouse, the system will promote you a dialog with options
- 
+![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image032.jpg?raw=true)
 ### If you pick Create, then the system allows you to create a new Field with minimum information
- 
+![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image033.png?raw=true)
 ### If you pick Assign, then the system allows you to link an existing Field
- 
+![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image035.png?raw=true)
 
 After you Create/Assign, you will see something as below
  
