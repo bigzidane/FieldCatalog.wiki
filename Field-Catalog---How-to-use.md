@@ -26,23 +26,23 @@ New Product
 ![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image005.jpg)
 
 To create a Product, there are 4 categories of information, you can set it up
-## 1.	Primary
-a.	Name
-b.	Description
-c.	Active
-d.	Baseline Version
-e.	Owner
-f.	Effective Date
-g.	Expiration Date
+## 1.Primary
+* Name
+* Description
+* Active
+* Baseline Version
+* Owner
+* Effective Date
+* Expiration Date
 
-## 2.	Permission
+## 2.Permission
 This is to grant View/Design permission for groups. 
 ![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image007.jpg)
 
-## 3.	Advance
+## 3.Advance
 This is to help you tag Keyword(s) to the product
 ![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image009.jpg)
 
-## 4.	Custom Fields
+## 4.Custom Fields
 This is to a very strong featuring which to allow you to create dynamic information which is customized for your products. Please see how the system create and generate Custom Fields in Custom Field section.
 ![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image011.jpg)
