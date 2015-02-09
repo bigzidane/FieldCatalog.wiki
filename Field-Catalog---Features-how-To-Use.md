@@ -144,11 +144,11 @@ After we define a rectangle and release mouse, the system will promote you a dia
 ![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image035.png?raw=true)
 
 After you Create/Assign, you will see something as below
- 
+![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image037.png?raw=true)
 It does mean a Field linked to Screen already. You can click on that rectangle to go to Field detail page to view information about that field.
 
 # Product/Screen Map
- 
+![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image039.png?raw=true)
 This page is to show you all Screens/Fields belong to the selected product. As below screen, the product has 4 screens New Document, Open Document, Print Document and Page Setup. 
 You can come to this page by 
 * Product > Product Manage > Map
@@ -156,11 +156,12 @@ You can come to this page by
 If you want to go deeper such as to see how many child screens or how many fields on a screen, you simply click on that screen, you can see one more level deeper. For example, I want to see more about New Document screen, I click on it and see, ‘New Document’ screen has ‘Insert Button’ field.
  
 # Screen/Field navigation map
+![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image041.png?raw=true)
 As I mentioned above in New Screen section, we can define one more many parents for a screen. For example we can have this case in Microsoft Word as on Main screen, click Open and then the Open dialog displays, it means in Open Dialog screen has ‘Main’ screen as a parent. For that instance, we can define as below
- 
+![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image0439.png?raw=true)
  
 Later than, if you want to see Navigation Map for ‘Open Dialog’ screen, you can see as below
- 
+![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image045.png?raw=true)
 As you can see, the system will show Open dialog has 2 parents. It does help us in term of answering If I change code/business rules for ‘Open Dialog’ , we need to cover 2 flows from ‘New Microsoft Word’ and ‘Open Document ‘
 
 # New/Manage User
@@ -173,7 +174,7 @@ This is to New/Manage groups in Field Catalog. I will not document much here bec
 Well, let think like, you want to document what your system behaviors when a screen is load or unload. Or you want to document what your system does when a button is clicked. You can say, you can enter those things for Business Rule tab when you create Screen or Field. That is correct too. 
 But it is better if somehow we can link rules specific to Load event or Click event. That is why I provide Events in Field Catalog.
 Take one example, if I want to support Click event for Fields. I will define a Click event using New Event screen
- 
+![](https://github.com/bigzidane/FieldCatalog/blob/master/doc/images/image047.png?raw=true)
 After that, you can see the system will generate for you more space to enter Rules for Click event on every field. Now we can see Event tab when you create/edit Field.
 The same thing will apply for Screen too.
  
