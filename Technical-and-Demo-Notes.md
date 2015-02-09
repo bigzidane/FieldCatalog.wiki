@@ -6,11 +6,12 @@
 * **MySQL** 5.1.31
 
 # Demo Application
-[http://fieldcatalog-itservicesdepot.rhcloud.com/pages/unsecure/login.xhtml](FieldCatalog-OpenShift)
+[FieldCatalog on OpenShift](http://fieldcatalog-itservicesdepot.rhcloud.com/pages/unsecure/login.xhtml)
+
 **Admin role**
-admin@itservicesdepot.com
-tryme123
+* admin@itservicesdepot.com
+* tryme123
 
 **Viewer Role**
-guest@itservicesdepot.com
-tryme123
+* guest@itservicesdepot.com
+* tryme123
